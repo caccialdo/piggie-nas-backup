@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>piggie-nas backup</title>
+<style>body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;max-width:42rem;margin:3rem auto;padding:0 1.25rem;color:#1a1a1a;background:#fff}h1{font-size:1.6rem;line-height:1.25}h2{font-size:1.15rem;margin-top:2rem}a{color:#0b57d0}footer{margin-top:3rem;font-size:.9rem;color:#555}</style>
+</head>
+<body>
+<h1>piggie-nas backup</h1>
+<p>piggie-nas backup is a private backup script that I wrote for myself. Once a day it runs on a computer I own, makes one encrypted archive of my own server configuration, and uploads that archive to my own Google Drive account. It also removes its older archives so the folder does not grow without limit.</p>
+<p>It is not a product or a service. I do not offer it to anyone else, there is nothing to sign up for, and it has exactly one user: me. This page exists because Google asks for a home page before an OAuth app can be published, even a personal one.</p>
+<h2>What it can access in Google Drive</h2>
+<p>The script asks for one Google permission, <code>drive.file</code>. That permission covers only the files the script itself creates, which means its own backup archives and the folder it keeps them in. It cannot see, read or change anything else in Google Drive.</p>
+<p>It collects no analytics, it has no server of its own, and it sends data to nobody. The only place an archive goes is my own Google Drive.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+<footer>A personal project by <a href="https://github.com/caccialdo">caccialdo</a>.</footer>
+</body>
+</html>
