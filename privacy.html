@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — piggie-nas backup</title>
+<style>body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;max-width:42rem;margin:3rem auto;padding:0 1.25rem;color:#1a1a1a;background:#fff}h1{font-size:1.6rem;line-height:1.25}h2{font-size:1.15rem;margin-top:2rem}a{color:#0b57d0}footer{margin-top:3rem;font-size:.9rem;color:#555}</style>
+</head>
+<body>
+<h1>Privacy policy</h1>
+<p>piggie-nas backup is a private backup script that I wrote for myself. It is not a product or a service, I do not offer it to anyone else, and it has exactly one user: me. This policy describes what it does with Google data, which in practice means my own data.</p>
+<h2>Google data it accesses</h2>
+<p>The script uses one Google permission, <code>https://www.googleapis.com/auth/drive.file</code>. With that permission it creates a folder in my Google Drive, uploads one encrypted archive of my own server configuration to that folder once a day, lists the archives it put there, and deletes the ones that have aged out. That is the whole of its access.</p>
+<p>It cannot see, read or change any other file in Google Drive, because <code>drive.file</code> covers only files the script itself created. It does not access Gmail, Contacts, Calendar, Photos or any other Google service, and it does not read my Google profile beyond what signing in requires.</p>
+<h2>Where the data goes</h2>
+<p>Archives go from a computer I own to my own Google Drive account, and nowhere else. The script has no server, no database and no analytics. It shares nothing with any third party, and it does not use Google data for advertising, profiling or training anything.</p>
+<p>Each archive is encrypted on my own computer before it is uploaded, with a password only I hold, so the contents are not readable in Google Drive.</p>
+<h2>How long backups are kept</h2>
+<p>The script keeps every daily archive for 30 days, then the earliest archive of each month for two years. Older archives are deleted from Google Drive. I can also delete the folder by hand at any time, and the script will simply recreate it on its next run.</p>
+<h2>Revoking access</h2>
+<p>Access can be withdrawn at any time from the <a href="https://myaccount.google.com/permissions">third-party access page</a> of the Google account, by removing piggie-nas backup. Revoking access stops the script from reaching Google Drive; the archives already there stay until they are deleted by hand.</p>
+<h2>Changes</h2>
+<p>If what the script does ever changes in a way that matters here, I will update this page. Last updated 1 January 2027.</p>
+<p><a href="index.html">Home page</a></p>
+<footer>A personal project by <a href="https://github.com/caccialdo">caccialdo</a>.</footer>
+</body>
+</html>
